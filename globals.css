@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply bg-panel-950 text-ink-100;
+  }
+  ::selection {
+    @apply bg-amber-400/30;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #1F2430 #0A0C10;
+  }
+  *::-webkit-scrollbar {
+    height: 8px;
+    width: 8px;
+  }
+  *::-webkit-scrollbar-track {
+    background: #0A0C10;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: #1F2430;
+    border-radius: 4px;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
